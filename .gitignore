@@ -1,0 +1,14 @@
+# Private notes: kept on the computer
+AGENTS.md
+# Early versions of the page
+v1/
+v2/
+v3/
+v4/
+# The downloaded recordings (180 MB): only needed to rebuild packs/. Their licences and the download list stay.
+samples/**
+!samples/MANIFEST.md
+!samples/*/
+!samples/*/LICENSE
+!samples/*/README.md
+__pycache__/
